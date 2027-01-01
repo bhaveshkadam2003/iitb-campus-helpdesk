@@ -47,3 +47,17 @@ This document records two real ways AI was used during this assignment: **one pr
 - Checked local tooling directly (`git --version`, `node -v`, `npm.cmd -v`, `python --version`, `docker --version`, `docker compose version`).
 - Inspected the downloaded `docker-compose.yml` and `init.sh` (verified LF line endings and caught the missing bench volume).
 - Confirmed exact live `HD Ticket`, `HD Ticket Status`, and `HD Ticket Type` metadata inside the running container and validated all 6 `HD Ticket Type` records and `In Progress` status were created cleanly.
+- Verified the application from a fresh GitHub clone using
+  the existing local Frappe instance. Installed Python
+  dependencies, passed all 9 backend unit tests, installed
+  frontend dependencies using npm.cmd ci, and successfully
+  built and ran the React application.
+- Manually verified browser API requests through Chrome
+  Developer Tools, confirming that the recorded application
+  requests went through FastAPI on port 8001.
+- Checked tracked files and local Git history for the current
+  Frappe API credentials. Neither credential was found.
+- Clarified that recorded Frappe commit IDs identify the
+  tested environment but are not automatically enforced by
+  the upstream installation scripts. A completely independent
+  fresh Frappe installation was not tested.
